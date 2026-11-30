@@ -1,10 +1,9 @@
----
 - name: Assert supported VM platform
   ansible.builtin.assert:
     that:
-      - ansible_distribution == "Ubuntu"
-      - ansible_distribution_version is version("24.04", "==")
-      - ansible_architecture == "x86_64"
+      - ansible_facts['distribution'] == "Ubuntu"
+      - ansible_facts['distribution_version'] is version("26.04", "==")
+      - ansible_facts['architecture'] == "x86_64"
     fail_msg: "Требуется Ubuntu Server 24.04 amd64"
 
 - name: Install base packages and remote module dependencies
