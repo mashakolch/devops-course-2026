@@ -1,0 +1,6 @@
+---
+app_image: "ghcr.io/mashakolch/devops-ci-app"
+app_tag: "f7984b3ecc2aba38a16c0a9f6d1abd4c3464cf6c"
+app_container_name: "devops-ci-app"
+app_host_port: 5000
+app_internal_port: 5000
